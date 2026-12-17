@@ -1,7 +1,7 @@
 %global forgeurl https://github.com/zquestz/plank-reloaded
 
 Name:           plank-reloaded
-Version:        0.11.178
+Version:        0.11.179
 Release:        1%{?dist}
 Summary:        Elegant and simple dock
 
